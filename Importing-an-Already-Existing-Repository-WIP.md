@@ -1,5 +1,3 @@
-How to set up git in eclipse
-
 Open Eclipse
 
 [[https://imgur.com/Sv3Z3Re.png]]
