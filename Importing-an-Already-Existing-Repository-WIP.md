@@ -8,7 +8,7 @@ Window -> Perspective -> Open Perspective -> Other -> Git -> Open
 
 Select Clone a Git Repository
 
-[[https://imgur.com/UerOiLm]]
+[[https://imgur.com/UerOiLm.png]]
 
 Copy the link from the repository on GitHub
 
